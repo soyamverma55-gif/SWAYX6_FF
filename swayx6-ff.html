@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b14">
+<meta name="description" content="SWAYX6 FF fan-made Free Fire sensitivity starter presets and DPI guidance.">
+<title>SWAYX6 FF | Sensitivity Pro</title>
+<style>
+:root{color-scheme:dark;--bg:#070b14;--panel:#101a2b;--blue:#28a7ff;--cyan:#65d7ff;--text:#eef6ff;--muted:#9aacc4;--line:#20344e}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at 80% -10%,#12335b 0,transparent 35%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+button,select,input{font:inherit}
+button{cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{max-width:760px;margin:auto;padding:18px 15px 70px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:8px 0 18px}
+.logo{font-weight:1000;letter-spacing:1.5px;font-size:21px}.logo span{color:var(--blue)}
+.tag{font-size:10px;color:var(--cyan);border:1px solid #28618e;padding:6px 9px;border-radius:30px}
+.hero{border:1px solid #24517c;border-radius:22px;padding:24px 20px;background:linear-gradient(135deg,#102d4d,#0b1424 65%);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:180px;height:180px;border:2px solid #237ec7;border-radius:50%;right:-75px;top:-60px;box-shadow:0 0 45px #168fff66;pointer-events:none}
+.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:2px;font-weight:800}
+.hero h1{font-size:31px;line-height:1.05;margin:10px 0}
+.hero p{color:#b7c9df;font-size:13px;max-width:400px;line-height:1.6}
+.hero button,.primary{background:linear-gradient(90deg,#1688e8,#35baff);border:0;color:white;font-weight:800;padding:13px 18px;border-radius:12px}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:17px 0}
+.nav button{background:#101a2b;border:1px solid var(--line);color:#b8c9dd;border-radius:12px;padding:11px 3px;font-size:11px;font-weight:700}
+.nav button.active{border-color:var(--blue);color:white;background:#12345a}
+.section{display:none}.section.active{display:block}
+.card{background:linear-gradient(160deg,#111e31,#0c1422);border:1px solid var(--line);border-radius:17px;padding:17px;margin:13px 0}
+.card h2{font-size:17px;margin:0 0 6px}
+.muted{color:var(--muted);font-size:12px;line-height:1.55}
+.field{margin:14px 0}
+.field label{display:block;font-size:12px;color:#c5d6e9;margin-bottom:7px}
+select,input[type=number]{width:100%;padding:13px;background:#080f1b;color:white;border:1px solid #29415d;border-radius:11px;font-size:14px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.statgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-top:14px}
+.stat{background:#0a1422;border:1px solid #1d3855;border-radius:12px;padding:12px}
+.stat small{display:block;color:var(--muted);font-size:10px}.stat strong{font-size:23px;color:var(--cyan)}
+.result{display:none}.result.show{display:block}
+.setting{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #20344e}
+.setting:last-child{border:0}.setting span{font-size:13px;color:#c3d4e8}.setting b{font-size:18px;color:var(--cyan)}
+.primary{width:100%;margin-top:8px;font-size:14px}
+.secondary{background:#14243a;color:#d9edff;border:1px solid #2b5278;border-radius:10px;padding:10px 13px;font-weight:700}
+.note{border-left:3px solid #2aa7ff;padding:10px 12px;background:#0d1b2d;color:#a9c4df;font-size:11px;line-height:1.6;border-radius:0 9px 9px 0;margin-top:13px}
+footer{text-align:center;color:#8aa0bb;font-size:10px;padding:25px 0}
+.pill{display:inline-block;color:#71d6ff;background:#102d48;padding:5px 9px;border-radius:30px;font-size:10px;font-weight:800}
+@media(min-width:600px){.hero h1{font-size:42px}.nav button{font-size:13px;padding:13px}}
+@media(max-width:370px){.nav{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">SWAYX6 <span>FF</span></div><div class="tag">SENSITIVITY PRO</div></header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+<div class="eyebrow">FREE FIRE • AIM TUNING TOOL</div>
+<h1 id="hero-title">FIND YOUR<br><span style="color:#49baff">HEADSHOT</span> SETUP.</h1>
+<p>अपना डिवाइस चुनो, शुरुआती sensitivity सेटिंग पाओ और Training Ground में टेस्ट करके अपने हिसाब से एडजस्ट करो।</p>
+<button type="button" data-open-tab="generator">GENERATE SETTINGS ↗</button>
+</section>
+<nav class="nav" aria-label="Sensitivity tool sections">
+<button type="button" class="active" data-tab="generator" aria-pressed="true">⚡ Generator</button>
+<button type="button" data-tab="devices" aria-pressed="false">📱 Devices</button>
+<button type="button" data-tab="headshot" aria-pressed="false">🎯 Headshot</button>
+<button type="button" data-tab="dpi" aria-pressed="false">🔧 DPI</button>
+</nav>
+<section id="generator" class="section active" aria-labelledby="generator-title">
+<div class="card">
+<h2 id="generator-title">⚡ Sensitivity Generator</h2><p class="muted">अपना फोन और खेलने का तरीका चुनो। नीचे एक शुरुआती preset बनेगा।</p>
+<div class="field"><label for="device">आपका डिवाइस</label><select id="device"><option value="balanced">Other / अपना फोन</option><option value="vivo">Vivo Y56 5G</option><option value="redmi">Redmi / Xiaomi</option><option value="samsung">Samsung Galaxy</option><option value="realme">Realme</option><option value="oppo">OPPO</option><option value="iphone">iPhone</option></select></div>
+<div class="row">
+<div class="field"><label for="ram">RAM</label><select id="ram"><option value="4">4 GB</option><option value="6">6 GB</option><option value="8" selected>8 GB</option><option value="12">12 GB+</option></select></div>
+<div class="field"><label for="style">Play style</label><select id="style"><option value="one">One Tap</option><option value="drag">Drag Headshot</option><option value="balanced">Balanced</option></select></div>
+</div>
+<button type="button" class="primary" id="generate">GENERATE MY SENSI</button>
+</div>
+<div class="card result" id="result" aria-live="polite">
+<div class="pill">YOUR STARTER PRESET</div><h2 style="margin-top:10px">Your Sensitivity</h2>
+<div class="statgrid" id="stats"></div>
+<div class="setting"><span>Suggested DPI</span><b id="dpiValue">—</b></div>
+<button type="button" class="secondary" id="copy" style="width:100%;margin-top:12px">COPY SETTINGS</button>
+<p class="muted" id="presetNote"></p>
+</div>
+</section>
+<section id="devices" class="section" aria-labelledby="devices-title">
+<div class="card"><h2 id="devices-title">📱 Device-wise presets</h2><p class="muted">लोकप्रिय फोन के लिए शुरुआती सेटिंग्स। अपने फोन का मॉडल चुनो।</p>
+<div class="field"><label for="deviceQuick">फोन मॉडल</label><select id="deviceQuick"><option value="vivo">Vivo Y56 5G</option><option value="redmi">Redmi / Xiaomi</option><option value="samsung">Samsung Galaxy</option><option value="realme">Realme</option><option value="oppo">OPPO</option><option value="iphone">iPhone</option><option value="balanced">Other Android</option></select></div>
+<div id="deviceOutput" class="statgrid" aria-live="polite"></div>
+<div class="note">ये universal या official settings नहीं हैं। स्क्रीन, game update और व्यक्तिगत aim के अनुसार values बदल सकती हैं।</div></div>
+</section>
+<section id="headshot" class="section" aria-labelledby="headshot-title">
+<div class="card"><h2 id="headshot-title">🎯 Headshot starter settings</h2><p class="muted">One Tap और drag headshot के लिए शुरुआती range।</p>
+<div class="setting"><span>General</span><b>184–200</b></div><div class="setting"><span>Red Dot</span><b>176–192</b></div><div class="setting"><span>2X Scope</span><b>164–180</b></div><div class="setting"><span>4X Scope</span><b>144–168</b></div><div class="setting"><span>Sniper Scope</span><b>90–120</b></div><div class="setting"><span>Free Look</span><b>140–170</b></div>
+<div class="note">Training Ground में 5–10 मिनट अभ्यास करो। Aim सिर के ऊपर जा रहा हो तो General/Red Dot थोड़ा घटाओ; नीचे रुक रहा हो तो थोड़ा बढ़ाओ। हर बार 2–4 points ही बदलो।</div></div>
+</section>
+<section id="dpi" class="section" aria-labelledby="dpi-title">
+<div class="card"><h2 id="dpi-title">🔧 DPI guide</h2><p class="muted">DPI बदलना जरूरी नहीं है। Android में इसे बदलने से UI का आकार बदल सकता है।</p>
+<div class="field"><label for="currentDpi">अपना मौजूदा DPI / Smallest width (optional)</label><input id="currentDpi" type="number" inputmode="numeric" min="1" max="10000" placeholder="जैसे 420; पता न हो तो खाली छोड़ें"></div>
+<button type="button" class="primary" id="showDpi">SHOW DPI GUIDANCE</button><div id="dpiOutput" class="note" role="status" hidden></div>
+<div class="note">Developer options में Smallest width बदलने से पहले मौजूदा value लिख लो। बहुत ज्यादा DPI/width बदलाव से UI छोटा हो सकता है। Unknown values blindly सेट मत करना।</div></div>
+</section>
+</main>
+<footer>SWAYX6 FF • FAN-MADE SENSITIVITY TOOL<br>Not affiliated with Garena or Free Fire.</footer>
+</div>
+<script>
+const base={General:192,'Red Dot':184,'2X Scope':172,'4X Scope':156,'Sniper Scope':104,'Free Look':156};
+let latest='';
+
+function showTab(id){
+ document.querySelectorAll('.section').forEach(section=>section.classList.toggle('active',section.id===id));
+ document.querySelectorAll('.nav button').forEach(button=>{
+  const active=button.dataset.tab===id;
+  button.classList.toggle('active',active);
+  button.setAttribute('aria-pressed',String(active));
+ });
+ if(id==='devices')devicePreset();
+ window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+}
+function values(device,ram,style){
+ const result={...base};
+ const delta={vivo:0,redmi:1,samsung:-2,realme:1,oppo:0,iphone:-1,balanced:0}[device]??0;
+ if(style==='one'){result.General+=2;result['Red Dot']+=2;result['2X Scope']+=1;result['4X Scope']-=1}
+ if(style==='drag'){result.General-=2;result['Red Dot']-=1;result['2X Scope']-=2;result['4X Scope']-=2}
+ if(ram==='4'){result.General-=3;result['Red Dot']-=2;result['Free Look']-=3}
+ if(ram==='12'){result.General+=1;result['Red Dot']+=1}
+ Object.keys(result).forEach(key=>result[key]=Math.max(0,Math.min(200,result[key]+delta)));
+ return result;
+}
+function renderStats(data){
+ const grid=document.createDocumentFragment();
+ Object.entries(data).forEach(([name,value])=>{
+  const stat=document.createElement('div');stat.className='stat';
+  const label=document.createElement('small');label.textContent=name;
+  const number=document.createElement('strong');number.textContent=String(value);
+  stat.append(label,number);grid.append(stat);
+ });
+ return grid;
+}
+function paintStats(target,data){target.replaceChildren(renderStats(data))}
+function generate(){
+ const device=document.getElementById('device').value;
+ const ram=document.getElementById('ram').value;
+ const style=document.getElementById('style').value;
+ const data=values(device,ram,style);
+ const dpi=device==='iphone'?'Not applicable':'Keep current default';
+ paintStats(document.getElementById('stats'),data);
+ document.getElementById('dpiValue').textContent=dpi;
+ document.getElementById('presetNote').textContent='यह एक शुरुआती preset है, guaranteed headshots नहीं। Training Ground में टेस्ट करके छोटे बदलाव करें।';
+ document.getElementById('result').classList.add('show');
+ latest='SWAYX6 FF Starter Sensitivity\\n'+Object.entries(data).map(([name,value])=>name+': '+value).join('\\n')+'\\nDPI: '+dpi;
+}
+function devicePreset(){
+ const data=values(document.getElementById('deviceQuick').value,'8','one');
+ paintStats(document.getElementById('deviceOutput'),data);
+}
+async function copySettings(){
+ if(!latest)generate();
+ try{
+  await navigator.clipboard.writeText(latest);
+  document.getElementById('copy').textContent='COPIED!';
+  window.setTimeout(()=>document.getElementById('copy').textContent='COPY SETTINGS',1800);
+ }catch(error){
+  window.prompt('Clipboard access is unavailable. Copy these settings:',latest);
+ }
+}
+function dpiGuide(){
+ const field=document.getElementById('currentDpi');
+ const output=document.getElementById('dpiOutput');
+ const number=field.valueAsNumber;
+ output.hidden=false;
+ output.textContent=field.value.trim()&&Number.isFinite(number)&&number>0
+  ?`आपकी डाली गई value: ${number}. इसे तभी बदलें जब आपको original value पता हो। पहले screenshot/नोट बना लें; जरूरत न हो तो default पर रहें।`
+  :'DPI बदलना जरूरी नहीं है। अपने फोन की default Smallest width रहने दें। Headshot के लिए पहले in-game sensitivity और HUD practice करें।';
+}
+document.querySelectorAll('[data-tab]').forEach(button=>button.addEventListener('click',()=>showTab(button.dataset.tab)));
+document.querySelector('[data-open-tab]').addEventListener('click',()=>showTab('generator'));
+document.getElementById('generate').addEventListener('click',generate);
+document.getElementById('copy').addEventListener('click',copySettings);
+document.getElementById('showDpi').addEventListener('click',dpiGuide);
+document.getElementById('deviceQuick').addEventListener('change',devicePreset);
+devicePreset();
+</script>
+</body>
+</html>
